@@ -47,11 +47,13 @@ All variables are defined in `node_exporter/defaults/main.yml` and can be overri
 
 | Variable                       | Default                       | Description                                         |
 | ------------------------------ | ----------------------------- | --------------------------------------------------- |
-| `node_exporter_version`        | `1.11.1`                      | Node Exporter release version to install.           |
+| `node_exporter_version`        | `1.12.1`                      | Node Exporter release version to install.           |
 | `node_exporter_user`           | `node_exporter`               | System user that runs the service.                  |
 | `node_exporter_group`          | `node_exporter`               | System group for the service user.                  |
 | `node_exporter_listen_address` | `0.0.0.0:9100`                | Address and port the exporter listens on.           |
 | `node_exporter_download_url`   | GitHub release URL (computed) | Download URL, derived from `node_exporter_version`. |
+| `node_exporter_http_proxy`     | `""` (disabled)               | HTTP proxy used when downloading the release (e.g. `http://proxy.example.com:3128`). |
+| `node_exporter_https_proxy`    | `""` (disabled)               | HTTPS proxy used when downloading the release. |
 
 ## Usage
 

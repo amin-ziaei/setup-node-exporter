@@ -1,5 +1,5 @@
 ---
-node_exporter_version: "1.11.1"
+node_exporter_version: "1.12.1"
 
 node_exporter_user: node_exporter
 node_exporter_group: node_exporter
@@ -8,3 +8,8 @@ node_exporter_listen_address: "0.0.0.0:9100"
 
 node_exporter_download_url: >-
   https://github.com/prometheus/node_exporter/releases/download/v{{ node_exporter_version }}/node_exporter-{{ node_exporter_version }}.linux-amd64.tar.gz
+
+# Set to your proxy URL if the target host needs a proxy to reach GitHub.
+# Leave empty (default) if no proxy is required.
+node_exporter_http_proxy: ""
+node_exporter_https_proxy: ""
