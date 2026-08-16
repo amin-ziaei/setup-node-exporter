@@ -45,6 +45,15 @@
     remote_src: true
   notify: Restart node_exporter
 
+- name: Create textfile collector directory
+  ansible.builtin.file:
+    path: "{{ node_exporter_textfile_directory }}"
+    state: directory
+    owner: "{{ node_exporter_user }}"
+    group: "{{ node_exporter_group }}"
+    mode: '0755'
+    recurse: true
+
 - name: Create systemd service
   ansible.builtin.template:
     src: node_exporter.service.j2
